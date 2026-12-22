@@ -5,7 +5,6 @@ This folder contains the **BridgeLink** channel exports deployed on the Nexus en
 - **`1115/`** – 1115 Waiver ingestion channels (FHIR, CSV flat file, CCDA and HL7v2).
 - **`mco/`** – Managed Care Organization (MCO) file exchange channels (ESMF member files and HRSN screening outbound).
 - **`router/`** – The public entry point that routes 1115 API requests to the right ingestion channel.
-- **`mllp-tcp-test/`** – QA test clients that send MLLP and TCP messages to the nexus-ingestion-api through the NLB.
 
 These channels require BridgeLink **4.6.1 or higher** because they read configuration and schema files from [Lookup Manager](../lookup-manager/README.md).
 
@@ -24,7 +23,6 @@ channels/
 │   ├── configuration-map/   # BridgeLink configuration map used by MCO channels
 │   ├── mco-esmf/            # Per-MCO ESMF inbound channels + channel group
 │   └── mco-hrsn/            # HRSN screening outbound channels + channel group
-├── mllp-tcp-test/           # MLLP and TCP test clients for nexus-ingestion-api
 └── router/                  # RouterChannel (port 9000)
 ```
 
@@ -55,7 +53,6 @@ See the [RouterChannel README](router/README.md) for CORS, host allow-listing an
 | `1115` | 1115 Waiver ingestion channels | [README](1115/README.md) |
 | `mco` | MCO file exchange channels | [README](mco/README.md) |
 | `router` | Entry-point routing channel | [README](router/README.md) |
-| `mllp-tcp-test` | MLLP and TCP test clients for nexus-ingestion-api | [README](mllp-tcp-test/README.md) |
 
 ---
 
